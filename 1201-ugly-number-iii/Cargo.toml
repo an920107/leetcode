@@ -1,0 +1,6 @@
+[package]
+name = "ugly-number-iii"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
