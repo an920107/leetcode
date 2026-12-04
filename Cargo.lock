@@ -1757,6 +1757,10 @@ name = "smallest-stable-index-ii"
 version = "0.1.0"
 
 [[package]]
+name = "smallest-string-with-swaps"
+version = "0.1.0"
+
+[[package]]
 name = "smallest-subsequence-of-distinct-characters"
 version = "0.1.0"
 
