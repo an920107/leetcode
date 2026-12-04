@@ -1,0 +1,6 @@
+[package]
+name = "first-matching-character-from-both-ends"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
