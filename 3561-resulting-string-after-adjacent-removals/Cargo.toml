@@ -1,0 +1,6 @@
+[package]
+name = "resulting-string-after-adjacent-removals"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]

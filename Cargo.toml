@@ -102,6 +102,9 @@ members = [
   "1189-maximum-number-of-balloons",
   "1190-reverse-substrings-between-each-pair-of-parentheses",
   "1200-minimum-absolute-difference",
+  "1201-ugly-number-iii",
+  "1202-smallest-string-with-swaps",
+  "1203-sort-items-by-groups-respecting-dependencies",
   "1209-remove-all-adjacent-duplicates-in-string-2",
   "1254-number-of-closed-islands",
   "1260-shift-2d-grid",
@@ -356,6 +359,7 @@ members = [
   "3551-minimum-swaps-to-sort-by-digit-sum",
   "3558-number-of-ways-to-assign-edge-weights-i",
   "3559-number-of-ways-to-assign-edge-weights-ii",
+  "3561-resulting-string-after-adjacent-removals",
   "3567-minimum-absolute-difference-in-sliding-submatrix",
   "3568-minimum-moves-to-clean-the-classroom",
   "3573-best-time-to-buy-and-sell-stock-v",
@@ -421,6 +425,7 @@ members = [
   "3875-construct-uniform-parity-array-i",
   "3876-construct-uniform-parity-array-ii",
   "3882-minimum-xor-path-in-a-grid",
+  "3884-first-matching-character-from-both-ends",
   "3886-sum-of-sortable-integers",
   "3903-smallest-stable-index-i",
   "3904-smallest-stable-index-ii",
@@ -428,7 +433,7 @@ members = [
   "3942-minimum-operations-to-sort-a-permutation",
   "3946-maximum-number-of-items-from-sale-i",
   "3963-create-grid-with-exactly-one-path",
-  "3970-shortest-path-with-at-most-k-consecutive-identical-characters", "1201-ugly-number-iii", "1202-smallest-string-with-swaps", "3884-first-matching-character-from-both-ends", "1203-sort-items-by-groups-respecting-dependencies",
+  "3970-shortest-path-with-at-most-k-consecutive-identical-characters",
 ]
 
 [workspace.package]
