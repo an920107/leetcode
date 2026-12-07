@@ -1,0 +1,6 @@
+[package]
+name = "minimum-number-of-food-buckets-to-feed-the-hamsters"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
