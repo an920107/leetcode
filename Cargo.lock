@@ -282,6 +282,10 @@ name = "jump-game-vii"
 version = "0.1.0"
 
 [[package]]
+name = "kth-distinct-string-in-an-array"
+version = "0.1.0"
+
+[[package]]
 name = "kth-smallest-amount-with-single-denomination-combination"
 version = "0.1.0"
 
