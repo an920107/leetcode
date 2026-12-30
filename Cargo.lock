@@ -396,6 +396,10 @@ name = "maximum-product-of-two-elements-in-an-array"
 version = "0.1.0"
 
 [[package]]
+name = "maximum-profit-from-valid-topological-order-in-dag"
+version = "0.1.0"
+
+[[package]]
 name = "maximum-score-of-non-overlapping-intervals"
 version = "0.1.0"
 

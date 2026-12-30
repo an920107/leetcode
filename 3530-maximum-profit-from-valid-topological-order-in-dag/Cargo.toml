@@ -1,0 +1,6 @@
+[package]
+name = "maximum-profit-from-valid-topological-order-in-dag"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
