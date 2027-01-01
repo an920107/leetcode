@@ -230,6 +230,10 @@ name = "find-x-value-of-array-i"
 version = "0.1.0"
 
 [[package]]
+name = "first-bad-version"
+version = "0.1.0"
+
+[[package]]
 name = "first-matching-character-from-both-ends"
 version = "0.1.0"
 

@@ -1,0 +1,6 @@
+[package]
+name = "first-bad-version"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
