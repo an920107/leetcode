@@ -1722,6 +1722,10 @@ name = "search-in-rotated-sorted-array"
 version = "0.1.0"
 
 [[package]]
+name = "second-largest-digit-in-a-string"
+version = "0.1.0"
+
+[[package]]
 name = "separate-the-digits-in-an-array"
 version = "0.1.0"
 
